@@ -2,7 +2,7 @@ This article describes the javadoc bug.   Commenter says "Issue is reproducible 
 
 * [Broken links when generating from project without modules](https://bugs.openjdk.java.net/browse/JDK-8215291)
 
-This article describes the reason the `--no-module-directories` option was removed:
+This article describes the `--no-module-directories` option as temporary and explains why it was removed:
 
 * [Remove support for `--no-module-directories`](https://bugs.openjdk.java.net/browse/JDK-8215580) Explains 
 
